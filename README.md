@@ -55,7 +55,7 @@ Dataset source: [UCI Bank Marketing Dataset](https://doi.org/10.24432/C5K306)
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](Dashboard_Screenshots/PowerBI_Dashboard.png)
+![Power BI Dashboard](Dashboard_Screenshots/Power%20BI_Dashboard.png)
 
 
 ## Key Findings
